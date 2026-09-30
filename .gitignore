@@ -223,3 +223,21 @@ documents/*
 # PII (e.g. cv/jane-doe-master-cv.pdf). #1723
 data/intake-state.json
 data/agent-inbox.md
+
+# Fork-local private scratch, CV previews, and agent indexes.
+/tmp/
+/.agents/agents/
+/.codegraph/
+/.serena/
+/.codex/
+/.career-ops-data
+/graphify-out/
+
+# Reports may include HTML, images, or exports as well as Markdown.
+/reports/**
+!/reports/.gitkeep
+
+# Environment variants can contain credentials; retain public templates.
+.env.*
+!.env.example
+!.env.template
